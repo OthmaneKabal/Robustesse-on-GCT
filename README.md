@@ -30,10 +30,6 @@ On Windows PowerShell, activate the environment with:
 .\.venv\Scripts\Activate.ps1
 ```
 
-> Neither `tdgbench` nor `tdg-bench` is currently published on PyPI. The
-> declared package name is `tdg-bench` (imported as `tdg_bench`), so until its
-> public release `requirements.txt` installs the pinned source revision.
-
 ## Data
 
 The three text-derived graphs — GT2KG and KGGen for the Biomedical domain, and
