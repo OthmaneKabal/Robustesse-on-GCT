@@ -1,0 +1,2 @@
+# TDGBench is pinned to the revision used to prepare this reproduction package.
+tdg-bench @ git+https://github.com/OthmaneKabal/tdg-bench.git@3a112e361998670f676f6bfe31341a838e6b4e42
